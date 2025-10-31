@@ -1,0 +1,77 @@
+.logo-header {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 32px 0 16px 40px;
+  gap: 7px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  height: 35px; /* Standardized height for all elements */
+}
+
+/* All logo elements get the same height */
+.logo-main,
+.logo-title,
+.logo-circle,
+.logo-right {
+  height: 35px;
+  display: flex;
+  align-items: center;
+}
+
+/* Text matches logo height visually */
+.logo-title {
+  color: #666;
+  text-align: right;
+  font-family: 'Conthrax', Arial, sans-serif;
+  font-size: 27.992px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 96%;
+  letter-spacing: 1.539px;
+  text-transform: uppercase;
+}
+
+
+/* Circle container is flex and relative for "By" */
+.logo-circle {
+  width: 15px;
+  height: 20px;
+  border-radius: 50%;
+  background: transparent;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  margin: 0 8px;
+  display: flex;
+}
+
+/* Circle SVG always fills parent */
+.circle-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+/* "By" centered absolutely inside the circle */
+.by-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.5rem;
+  color: #222;
+  font-weight: 700;
+  pointer-events: none;
+  user-select: none;
+  
+}
+
+/* Saiyan logo height matches main logo/text height */
+.logo-right {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}

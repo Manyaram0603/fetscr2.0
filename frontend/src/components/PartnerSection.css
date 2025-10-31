@@ -1,0 +1,448 @@
+/* ============================
+   BASE STYLES (DESKTOP)
+============================ */
+.partnersection {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  text-align: center;
+  background: transparent;
+  height: 1350px;
+  margin-top: -170px;
+}
+
+/* Trusted Partner Section */
+.trusted-partners {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.partners-label {
+  color: #727272;
+  font-family: Inter, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 10px;
+  border: 1px solid #E8DEFD;
+  background: rgba(232, 222, 253, 0.05);
+  padding: 14px 32px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+/* Marquee Wrapper */
+.partner-logos-marquee {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #E8DEFD;
+  background: transparent; /* ✅ Fully transparent background */
+  border-radius: 10px;
+  padding: 6px 0;
+  margin: 0 auto 60px auto;
+}
+
+/* Marquee Track */
+.logos-track {
+  display: flex;
+  width: max-content;
+  animation: logosMarquee 22s linear infinite;
+  gap: 24px;
+}
+
+@keyframes logosMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Logo Card */
+.logo-label-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent; /* ✅ Removed white bg */
+  border-radius: 8px;
+  box-shadow: none;
+  padding: 8px 18px;
+}
+
+/* Partner Logo Images */
+.partner-logos-marquee img {
+  background: transparent !important;
+  mix-blend-mode: darken !important; /* ✅ Ensures logos blend nicely */
+  filter: brightness(1) contrast(1.1);
+  border: none !important;
+  box-shadow: none !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  height: 40px;
+  opacity: 0.95;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.partner-logos-marquee img:hover {
+  filter: brightness(1.2) contrast(1.2);
+  opacity: 1;
+}
+
+/* Perfect Team Section */
+.perfect-team-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.perfect-title {
+  color: #fff;
+  font-family: Inter, sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 auto 12px;
+  max-width: 600px;
+  margin-top: -160px;
+}
+
+.perfect-desc {
+  font-size: 18px;
+  color: #fff;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+/* ============================
+   FEATURES SECTION
+============================ */
+.features-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  margin-top: -80px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px;
+  justify-content: center;
+  max-width: 1100px;
+  width: 100%;
+}
+
+/* Feature Card */
+.feature-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 26px 30px;
+  display: flex;
+  height: 100px;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 6px 18px rgba(124, 58, 237, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.18);
+}
+
+/* Feature Icon */
+.feature-icon {
+  background: #f3f0ff;
+  color: #7c3aed;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+/* Icon Hover */
+.feature-card:hover .feature-icon {
+  background: #7c3aed;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Make icons turn white on hover */
+.feature-icon img {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: brightness(0) saturate(100%) invert(25%) sepia(89%) saturate(6621%)
+    hue-rotate(256deg) brightness(90%) contrast(101%);
+}
+
+.feature-card:hover .feature-icon img {
+  filter: brightness(0) invert(1);
+  transform: scale(1.1);
+}
+
+.feature-content {
+  text-align: left;
+}
+
+.feature-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #323232;
+  margin-bottom: 6px;
+}
+
+.feature-desc {
+  font-size: 15px;
+  color: #5f5f5f;
+  line-height: 1.4;
+}
+
+/* ============================
+   LEAD SECTION
+============================ */
+.lead-section {
+  text-align: center;
+  padding: 70px 20px;
+  background: #fff;
+}
+
+.lead-title {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  background: linear-gradient(90deg, #6366F1 0%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: -70px;
+  margin-bottom: 12px;
+}
+
+.lead-desc {
+  font-size: 18px;
+  color: #323232;
+  margin-bottom: 25px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.lead-btn {
+  background: linear-gradient(90deg, #6366F1 0%, #8B5CF6 100%);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(139, 92, 246, 0.2);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.lead-btn:hover {
+  transform: translateY(-2px);
+  background: #7c3aed;
+}
+
+.cssbox-img {
+  height: 70px;
+  margin-top: 150px;
+}
+
+/* ============================
+   RESPONSIVE STYLES
+============================ */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .partnersection {
+    height: 1050vw;
+    background: linear-gradient(180deg, #ffffff 0%, #faf9fc 10%, #ac9eff 65%, #836fff 100%);
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .feature-card {
+    width: 90%;
+  }
+
+  .perfect-team-section {
+    margin-top: -60px;
+  }
+
+  .perfect-title {
+    font-size: 32px;
+    margin-top: 0px;
+  }
+
+  .perfect-desc {
+    font-size: 15px;
+    line-height: 1.0;
+  }
+
+  .cssbox-img {
+    width: 60px;
+    top: 60px;
+    right: 3%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .partnersection {
+    position: relative;
+    width: 100%;
+    overflow: visible;
+    height: 1210px;
+    margin-top: -170px;
+  }
+
+  .partners-label {
+    font-size: 16px;
+    padding: 8px 18px;
+  }
+
+  .partner-logos-marquee {
+    margin-bottom: 30px;
+    background: transparent !important; /* ✅ force remove background */
+  }
+
+  .partner-logos-marquee img {
+    mix-blend-mode: darken !important;
+    background: transparent !important;
+    filter: brightness(1) contrast(1.05);
+  }
+
+  .perfect-title {
+    font-size: 30px;
+    margin-top: 13px;
+    color: #ffffff;
+    max-width: 90%;
+  }
+
+  .perfect-desc {
+    font-size: 14.5px;
+    color: #ffffff;
+    width: 90%;
+  }
+
+  .features-section {
+    margin-top: -90px;
+  }
+
+  .feature-card {
+    width: 85%;
+    padding: 20px;
+  }
+
+  .feature-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .feature-title {
+    font-size: 16px;
+  }
+
+  .feature-desc {
+    font-size: 13.5px;
+  }
+
+  .lead-section {
+    text-align: left;
+  }
+
+  .lead-title {
+    font-size: 28px;
+    padding: 0 28px;
+    margin-top: -30px;
+  }
+
+  .lead-desc {
+    font-size: 12px;
+    padding: 0 33px;
+  }
+
+  .lead-btn {
+    font-size: 14px;
+    padding: 10px 22px;
+    width: 320px;
+    height: 40px;
+  }
+
+  .cssbox-img {
+    position: relative;
+    display: block;
+    margin: 40px auto 0;
+    width: 100%;
+    max-width: 1800px;
+    height: auto;
+    opacity: 0.9;
+    transform: scale(4);
+    filter: brightness(30%) saturate(100%) invert(74%) sepia(3%)
+            saturate(0%) hue-rotate(184deg) brightness(91%) contrast(92%);
+  }
+}
+
+/* Smallest screens */
+@media (max-width: 420px) {
+  .perfect-title {
+    font-size: 24px;
+  }
+
+  .perfect-desc {
+    font-size: 13px;
+  }
+
+  .feature-card {
+    width: 92%;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .feature-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .feature-title {
+    font-size: 15px;
+  }
+
+  .feature-desc {
+    font-size: 13px;
+  }
+
+  .lead-title {
+    font-size: 22px;
+  }
+
+  .lead-btn {
+    font-size: 13.5px;
+    padding: 8px 18px;
+  }
+
+  .partner-logos-marquee img {
+    height: 26px;
+  }
+
+  .cssbox-img {
+    width: 200px;
+    margin: 0 auto;
+    display: block;
+    position: relative;
+  }
+}
+
+/* Always show SVG icons */
+.feature-icon svg {
+  width: 100%;
+  height: 100%;
+  color: currentColor;
+}

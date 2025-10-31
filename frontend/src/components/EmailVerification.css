@@ -1,0 +1,326 @@
+.signup-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f7f9fc;
+  min-height: 100vh;
+  padding: 40px 0;
+  position: relative;
+}
+
+.signup-card {
+  display: flex;
+  flex-direction: row;
+  width: 1190px;
+  height: 550px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 0;
+  overflow: hidden;
+  margin-top: 30px;
+}
+
+.signup-card-graphic {
+  background: #2e2763;
+  width: 360px;
+  padding: 38px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.signup-step-caption {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 44px;
+}
+.signup-card-form {
+  flex: 1;
+  padding: 56px 64px 56px 64px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.signup-title {
+  color: #000;
+  font-family: Poppins, sans-serif;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 64px;
+  text-align: center;
+  margin: 0 0 10px 0;
+  letter-spacing: 0.1px;
+  width: 100%;
+}
+
+.signup-input-hint {
+  color: #23273A;
+  text-align: center;
+  font-family: Poppins, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin: 12px 0 18px 0;
+  width: 100%;
+  max-width: 430px;
+}
+
+.signup-form {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup-input {
+  width: 100%;
+  max-width: 430px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1.7px solid #C3C4D5;
+  background: #fff;
+  padding: 0 22px;
+  height: 53px;
+  font-size: 18px;
+  margin-bottom: 18px;
+  outline: none;
+  font-family: Poppins, sans-serif;
+  color: #2C2653;
+  transition: border 0.18s;
+}
+.signup-input:focus {
+  border: 1.7px solid #2C2653;
+}
+/* OTP box styling */
+.otp-input {
+  font-size: 30px !important;
+  width: 58px !important;
+  height: 54px !important;
+  text-align: center;
+  border: 1.9px solid #C3C4D5;
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+  margin: 0;
+  box-sizing: border-box;
+  transition: border 0.16s;
+}
+.otp-input:focus {
+  border: 1.9px solid #2C2653;
+  background: #f6f6fc;
+}
+
+.signup-submit-btn,
+.signup-form button[type="button"] {
+  width: 100%;
+  max-width: 430px;
+  min-width: 180px;
+  height: 53px;
+  font-size: 18px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.signup-submit-btn {
+  background: #e4e6ef;
+  color: #aeaed4;
+  font-weight: 600;
+  border: none;
+  cursor: not-allowed;
+  margin-bottom: 0;
+  margin-top: 10px;
+  transition: background 0.2s, color 0.2s;
+}
+.signup-submit-btn.signup-submit-enabled {
+  background: #2C2653;
+  color: #fff;
+  cursor: pointer;
+}
+.signup-submit-btn.signup-submit-enabled:hover {
+  background: #2C2653;
+}
+.signup-back-btn {
+  position: absolute;
+  top: 18px;
+  left: 36px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #2C2653;
+  cursor: pointer;
+  z-index: 10;
+  line-height: 1;
+  padding: 0 8px;
+  transition: background 0.18s;
+}
+.signup-back-btn:hover,
+.signup-back-btn:focus {
+  background: #f4f6fb;
+  outline: none;
+}
+/* Popups */
+.signup-input-popup.error { background: #C60029; color: #fff; }
+.signup-input-popup.success { background: #10bb42; color: #fff; }
+
+.signup-input-popup.success {
+  background: #10bb42;
+  color: #fff;
+  border: none;
+}
+.signup-input-popup.error {
+  background: #C60029;
+  color: #fff;
+  border: none;
+}
+.otp-input-error {
+  border: 2px solid #C60029 !important;
+}
+
+/* Responsive styling */
+@media (max-width: 900px) {
+  .hero-brand-row{
+  justify-content: center;
+  }
+  .signup-page-container {
+    padding: 24px 0;
+  }
+
+  .signup-card {
+    flex-direction: column;         /* Stack vertically */
+    width: 92%;
+    height: auto;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .signup-card-graphic {
+    background: #36165c;
+    width: 95%;
+    height: 238px;
+    padding: 32px 0 20px;
+    border-radius: 18px 18px 0 0;
+  }
+
+  .graphic-composite {
+    width: 200px;
+    height: auto;
+  }
+
+  .graphic-person.cover {
+    position: relative;
+    top: 0;
+    width: 190%;
+    height: 403px;
+  }
+
+  .signup-step-caption {
+    margin-top:-20px;
+    font-size: 14px;
+    color: #000;
+    z-index: 3;
+  }
+
+  .signup-card-form {
+    padding: 28px 22px 36px;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+ .signup-title {
+    font-size: 15px !important; /* force 14px exactly */
+    width: 100%;
+    text-align: center;
+    line-height: 3.4;
+    white-space: nowrap;        /* keep in one line */
+    overflow: visible;          /* ensure text not clipped */
+    text-overflow: unset;       /* no "..." */
+    transform: none !important;
+    margin-top: 60px; /* prevent scaling from affecting it */
+  }
+  .signup-subtitle {
+    font-size: 9px !important;
+    margin-bottom: 32px;
+    line-height: 1.5;
+  }
+
+  .signup-form {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .signup-input {
+    width: 75%;          /* much smaller than full width */
+    max-width: 260px;    /* prevents it from going too wide */
+    margin: 0 auto;      /* centers the input */
+    display: block;
+  }
+  .signup-input-row {
+    height: 60px;
+  }
+
+  /* Center help button */
+  .signup-help-btn {
+    position: static;
+    margin-top: 12px;
+    align-self: flex-end;
+  }
+
+  .signup-help-card {
+    top: auto;
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+  }
+  .signup-input-hint{
+    font-size: 10px;
+  }
+  .signup-submit-btn{
+    margin-top: -10px;
+  }
+  .signup-login-link{
+    text-align: left;
+    font-size: 12px;
+    margin-top: -20px;
+  }
+}
+
+/* 📱 Ultra-small phones ≤500px */
+@media (max-width: 700px) {
+  .signup-card {
+    width: 95%;
+  }
+
+  .graphic-composite {
+    width: 180px;
+  }
+
+  .signup-title {
+    font-size: 20px;
+  }
+
+  .signup-subtitle {
+    font-size: 13px;
+  }
+  .email-name{
+    margin-top: 40px;
+  }
+}
+/* 📱 Hide Help Button and Card in Mobile View */
+@media (max-width: 900px) {
+  .signup-help-btn,
+  .signup-help-card {
+    display: none !important;
+  }
+}

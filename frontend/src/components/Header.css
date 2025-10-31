@@ -1,0 +1,286 @@
+/* Sticky bottom nav bar container */
+.sticky-bottom-nav {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  width: min(90%, 820px);
+  height: 60px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+
+  background: rgba(192, 170, 245, 0.25);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 4px rgba(0, 0, 0, 0.15);
+  
+  padding: 0 24px;
+  transition: all 0.3s ease;
+}
+
+.sticky-bottom-nav:hover {
+  background: rgba(192, 170, 245, 0.35);
+  border-color: rgba(168, 134, 247, 0.3);
+  box-shadow: 0 8px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Nav items group */
+/* Nav items */
+.nav-items {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Nav link */
+.nav-link {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #232125;
+  text-decoration: none;
+  padding: 14px 26px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.25s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ Modern hover effect (only one at a time) */
+.nav-link:hover {
+  background: #fff;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  box-shadow: 0 4px 10px rgba(124, 58, 237, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Auth Button Group */
+.nav-authbox {
+  display: flex;
+  border: 2px solid #e4e2ee;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+  padding: 0;
+}
+
+.nav-auth-innerbox {
+  display: flex;
+  background: #fff;
+  overflow: hidden;
+  margin: 5px;
+}
+
+/* Auth button base */
+.signup,
+.login {
+  flex: 1 1 0;
+  min-width: 110px;
+  background: #fff;
+  font-size: 1.12rem;
+  font-weight: 600;
+  padding: 11px 18px;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  transition: background 0.16s, color 0.16s, border 0.16s;
+  white-space: nowrap;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Base backgrounds */
+.signup {
+  color: #232125;
+  background: #fff;
+}
+
+.login {
+  background: #8B5CF6;
+  color: #fff;
+}
+
+/* Hover Effects */
+.signup:hover,
+.signup:focus {
+  background: #8B5CF6 !important;
+  color: #fff !important;
+}
+
+/* Signup hover affects login */
+.signup:hover ~ .login,
+.signup:focus ~ .login {
+  background: #fff !important;
+  color: #8B5CF6 !important;
+  border-color: #8B5CF6 !important;
+}
+
+.login:hover,
+.login:focus {
+  background: #8B5CF6 !important;
+  color: #fff !important;
+}
+
+.login:hover ~ .signup,
+.login:focus ~ .signup {
+  background: #fff !important;
+  color: #232125 !important;
+}
+
+/* Restore inactive state */
+.login:not(:hover):not(:focus) ~ .signup {
+  background: #fff !important;
+  color: #232125 !important;
+}
+
+/* Focus outline */
+.signup:focus {
+  outline: 2px solid #8B5CF6;
+  outline-offset: 2px;
+}
+
+/* ==================== MOBILE MENU STYLES ==================== */
+.mobile-menu-icon {
+  display: none;
+}
+
+/* ---------- FIXED MOBILE SECTION ---------- */
+@media (max-width: 460px) {
+  .mobile-menu-icon {
+    display: block;
+    position: absolute;
+    top: 29px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+    z-index: 200;
+    cursor: pointer;
+    background: #fff;
+    border-radius: 50%;
+    padding: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Hide nav bar by default */
+  .sticky-bottom-nav {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: 60px;
+    right: 10px; /* ✅ Now aligned to right */
+    width: 80vw;
+    height: auto;
+    background: #fff;
+    border: 1px solid rgba(139, 92, 246, 0.21);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    padding: 14px 10px;
+    align-items: flex-start;
+  }
+
+  /* Show when toggled */
+  .sticky-bottom-nav.menu-open {
+    display: flex;
+    width: 300px;
+    height: 380px;
+    margin-right: 10px;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  .nav-items {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 70%;
+    margin-top: 30px;
+  }
+
+  .nav-link {
+    width: 70%;
+    text-align: left;
+    padding: 10px 16px;
+    font-size: 1.05rem;
+  }
+
+  .nav-authbox {
+    width: 90%;
+    flex-direction: column;
+    margin-top: 10px;
+    align-items: center;
+  }
+
+  .nav-auth-innerbox {
+    flex-direction: column;
+    width: 90%;
+    border-radius: 5px;
+  }
+
+  .signup,
+  .login {
+    width: 85%;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+}
+
+/* ---------- FIX: Remove lines/shadows under Sign Up & Login ---------- */
+.nav-authbox,
+.nav-authbox *,
+.nav-auth-innerbox,
+.nav-auth-innerbox * {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  background-image: none !important;
+}
+
+.nav-authbox::before,
+.nav-authbox::after,
+.nav-auth-innerbox::before,
+.nav-auth-innerbox::after,
+.signup::before,
+.signup::after,
+.login::before,
+.login::after {
+  content: none !important;
+  display: none !important;
+}
+
+.signup,
+.login,
+.signup:hover,
+.login:hover,
+.signup:focus,
+.login:focus {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  background-image: none !important;
+}
+
+.nav-auth-link,
+.signup,
+.login {
+  text-decoration: none !important;
+}
+
+.sticky-bottom-nav,
+.sticky-bottom-nav * {
+  box-shadow: none !important;
+}
